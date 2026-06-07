@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f5f5f5;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #ddd;
+}
+
+.navbar span {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* Layout */
+.app {
+  display: flex;
+  padding: 20px;
+}
+
+.left {
+  flex: 3;
+}
+
+.right {
+  flex: 1;
+  background: #eaeaea;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Grid */
+.shoe-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: #d2b48c;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border: none;
+  background: black;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Cart */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  background: white;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.cart button {
+  background: #d2b48c;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
